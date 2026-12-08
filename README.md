@@ -13,6 +13,7 @@ total interest, and total amount payable.
 From this directory, install dependencies and start the development server:
 
 ```sh
+cd creditsamadhan
 npm install
 npm run dev
 ```
