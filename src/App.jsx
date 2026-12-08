@@ -29,9 +29,9 @@ function getErrors(values) {
     values.tenure === '' ||
     !Number.isInteger(tenure) ||
     tenure < 1 ||
-    tenure > 100
+    tenure > 30
   ) {
-    errors.tenure = 'Choose a tenure from 1 to 100 years.'
+    errors.tenure = 'Choose a tenure from 1 to 30 years.'
   }
 
   return errors
